@@ -1,0 +1,17 @@
+C:\Users\HP\source\repos\HrProject\Hr.Business\bin\Debug\net8.0\Hr.Business.deps.json
+C:\Users\HP\source\repos\HrProject\Hr.Business\bin\Debug\net8.0\Hr.Business.dll
+C:\Users\HP\source\repos\HrProject\Hr.Business\bin\Debug\net8.0\Hr.Business.pdb
+C:\Users\HP\source\repos\HrProject\Hr.Business\bin\Debug\net8.0\Hr.Core.dll
+C:\Users\HP\source\repos\HrProject\Hr.Business\bin\Debug\net8.0\Hr.DataAccess.dll
+C:\Users\HP\source\repos\HrProject\Hr.Business\bin\Debug\net8.0\Hr.DataAccess.pdb
+C:\Users\HP\source\repos\HrProject\Hr.Business\bin\Debug\net8.0\Hr.Core.pdb
+C:\Users\HP\source\repos\HrProject\Hr.Business\obj\Debug\net8.0\Hr.Business.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\HrProject\Hr.Business\obj\Debug\net8.0\Hr.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\HrProject\Hr.Business\obj\Debug\net8.0\Hr.Business.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\HrProject\Hr.Business\obj\Debug\net8.0\Hr.Business.AssemblyInfo.cs
+C:\Users\HP\source\repos\HrProject\Hr.Business\obj\Debug\net8.0\Hr.Business.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\HrProject\Hr.Business\obj\Debug\net8.0\Hr.Busin.0F3ABF32.Up2Date
+C:\Users\HP\source\repos\HrProject\Hr.Business\obj\Debug\net8.0\Hr.Business.dll
+C:\Users\HP\source\repos\HrProject\Hr.Business\obj\Debug\net8.0\refint\Hr.Business.dll
+C:\Users\HP\source\repos\HrProject\Hr.Business\obj\Debug\net8.0\Hr.Business.pdb
+C:\Users\HP\source\repos\HrProject\Hr.Business\obj\Debug\net8.0\ref\Hr.Business.dll

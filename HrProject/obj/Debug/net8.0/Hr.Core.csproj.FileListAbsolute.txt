@@ -1,0 +1,11 @@
+C:\Users\HP\source\repos\HrProject\HrProject\bin\Debug\net8.0\Hr.Core.deps.json
+C:\Users\HP\source\repos\HrProject\HrProject\bin\Debug\net8.0\Hr.Core.dll
+C:\Users\HP\source\repos\HrProject\HrProject\bin\Debug\net8.0\Hr.Core.pdb
+C:\Users\HP\source\repos\HrProject\HrProject\obj\Debug\net8.0\Hr.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\HrProject\HrProject\obj\Debug\net8.0\Hr.Core.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\HrProject\HrProject\obj\Debug\net8.0\Hr.Core.AssemblyInfo.cs
+C:\Users\HP\source\repos\HrProject\HrProject\obj\Debug\net8.0\Hr.Core.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\HrProject\HrProject\obj\Debug\net8.0\Hr.Core.dll
+C:\Users\HP\source\repos\HrProject\HrProject\obj\Debug\net8.0\refint\Hr.Core.dll
+C:\Users\HP\source\repos\HrProject\HrProject\obj\Debug\net8.0\Hr.Core.pdb
+C:\Users\HP\source\repos\HrProject\HrProject\obj\Debug\net8.0\ref\Hr.Core.dll

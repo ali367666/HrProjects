@@ -1,0 +1,699 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\HrProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\impelementation\\employeeofvacacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\impelementation\\employeeofvacacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F34423A6-B00B-4F32-8DA6-B21A36948297}|Hr.DataAccess\\Hr.DataAccess.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.dataaccess\\context\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F34423A6-B00B-4F32-8DA6-B21A36948297}|Hr.DataAccess\\Hr.DataAccess.csproj|solutionrelative:hr.dataaccess\\context\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hrproject\\entities\\vacacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|solutionrelative:hrproject\\entities\\vacacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hrproject\\entities\\employeesofvacation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|solutionrelative:hrproject\\entities\\employeesofvacation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\impelementation\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\impelementation\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\impelementation\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\impelementation\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\impelementation\\vacacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\impelementation\\vacacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F882F4B-EDB9-43F6-8624-FFAB983CD37E}|HR.ConsoleApp\\HR.ConsoleApp.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F882F4B-EDB9-43F6-8624-FFAB983CD37E}|HR.ConsoleApp\\HR.ConsoleApp.csproj|solutionrelative:hr.consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F34423A6-B00B-4F32-8DA6-B21A36948297}|Hr.DataAccess\\Hr.DataAccess.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.dataaccess\\context\\hrdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F34423A6-B00B-4F32-8DA6-B21A36948297}|Hr.DataAccess\\Hr.DataAccess.csproj|solutionrelative:hr.dataaccess\\context\\hrdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F882F4B-EDB9-43F6-8624-FFAB983CD37E}|HR.ConsoleApp\\HR.ConsoleApp.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.consoleapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2F882F4B-EDB9-43F6-8624-FFAB983CD37E}|HR.ConsoleApp\\HR.ConsoleApp.csproj|solutionrelative:hr.consoleapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\abstracts\\iemployeeofvacacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\abstracts\\iemployeeofvacacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F882F4B-EDB9-43F6-8624-FFAB983CD37E}|HR.ConsoleApp\\HR.ConsoleApp.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.consoleapp\\hr.consoleapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{2F882F4B-EDB9-43F6-8624-FFAB983CD37E}|HR.ConsoleApp\\HR.ConsoleApp.csproj|solutionrelative:hr.consoleapp\\hr.consoleapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hrproject\\entities\\divisions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|solutionrelative:hrproject\\entities\\divisions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\impelementation\\positionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\impelementation\\positionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hrproject\\entities\\positions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|solutionrelative:hrproject\\entities\\positions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\positiondto\\positioncreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\positiondto\\positioncreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\abstracts\\ipositions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\abstracts\\ipositions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\impelementation\\divisionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\impelementation\\divisionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\employeeofvacaciondto\\getallempofvacdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\employeeofvacaciondto\\getallempofvacdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\employeeofvacaciondto\\createempofvacdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\employeeofvacaciondto\\createempofvacdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\employeeofvacaciondto\\updateempofvacdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\employeeofvacaciondto\\updateempofvacdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\abstracts\\ivacacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\abstracts\\ivacacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\abstracts\\iemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\abstracts\\iemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\vacaciondtos\\updatevacasiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\vacaciondtos\\updatevacasiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hrproject\\entities\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|solutionrelative:hrproject\\entities\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\departmentdto\\departmentgetalldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\departmentdto\\departmentgetalldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\divisiondtos\\divisionupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\divisiondtos\\divisionupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\positiondto\\positionupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\positiondto\\positionupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\departmentdto\\departmentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\departmentdto\\departmentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\employeesdtos\\employeescreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\employeesdtos\\employeescreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\abstracts\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\abstracts\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\positiondto\\positiongetalldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\positiondto\\positiongetalldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\exceptions\\dublicateexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\exceptions\\dublicateexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\services\\abstracts\\idivisionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\services\\abstracts\\idivisionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\departmentdto\\departmentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\departmentdto\\departmentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hrproject\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|solutionrelative:hrproject\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hrproject\\entities\\personel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|solutionrelative:hrproject\\entities\\personel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hrproject\\entities\\empoyees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{032C25F9-592D-4647-A929-F2A50A05F550}|HrProject\\Hr.Core.csproj|solutionrelative:hrproject\\entities\\empoyees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|c:\\users\\hp\\source\\repos\\hrproject\\hr.business\\dtos\\departmentdto\\departmentdeletedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D188CD-B65D-4405-9A54-D88579DD9AAA}|Hr.Business\\Hr.Business.csproj|solutionrelative:hr.business\\dtos\\departmentdto\\departmentdeletedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeOfVacacionService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\EmployeeOfVacacionService.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Impelementation\\EmployeeOfVacacionService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\EmployeeOfVacacionService.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Impelementation\\EmployeeOfVacacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T06:28:55.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Impelementation\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\DepartmentService.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Impelementation\\DepartmentService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:36:19.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Vacacion.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Vacacion.cs",
+              "RelativeDocumentMoniker": "HrProject\\Entities\\Vacacion.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Vacacion.cs",
+              "RelativeToolTip": "HrProject\\Entities\\Vacacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:27:14.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Impelementation\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\EmployeeService.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Impelementation\\EmployeeService.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAuwHMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T06:36:03.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeesOfVacation.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\EmployeesOfVacation.cs",
+              "RelativeDocumentMoniker": "HrProject\\Entities\\EmployeesOfVacation.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\EmployeesOfVacation.cs",
+              "RelativeToolTip": "HrProject\\Entities\\EmployeesOfVacation.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA8wBIAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T06:20:16.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.DataAccess\\Context\\DbContext.cs",
+              "RelativeDocumentMoniker": "Hr.DataAccess\\Context\\DbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.DataAccess\\Context\\DbContext.cs",
+              "RelativeToolTip": "Hr.DataAccess\\Context\\DbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:35:34.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VacacionService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\VacacionService.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Impelementation\\VacacionService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\VacacionService.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Impelementation\\VacacionService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:02:40.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HR.ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "HR.ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HR.ConsoleApp\\Program.cs",
+              "RelativeToolTip": "HR.ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:47:48.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HrDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.DataAccess\\Context\\HrDbContext.cs",
+              "RelativeDocumentMoniker": "Hr.DataAccess\\Context\\HrDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.DataAccess\\Context\\HrDbContext.cs",
+              "RelativeToolTip": "Hr.DataAccess\\Context\\HrDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:45:33.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HR.ConsoleApp\\appsettings.json",
+              "RelativeDocumentMoniker": "HR.ConsoleApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HR.ConsoleApp\\appsettings.json",
+              "RelativeToolTip": "HR.ConsoleApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-14T13:03:47.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HR.ConsoleApp",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HR.ConsoleApp\\HR.ConsoleApp.csproj",
+              "RelativeDocumentMoniker": "HR.ConsoleApp\\HR.ConsoleApp.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HR.ConsoleApp\\HR.ConsoleApp.csproj",
+              "RelativeToolTip": "HR.ConsoleApp\\HR.ConsoleApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T13:04:22.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Divisions.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Divisions.cs",
+              "RelativeDocumentMoniker": "HrProject\\Entities\\Divisions.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Divisions.cs",
+              "RelativeToolTip": "HrProject\\Entities\\Divisions.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:38:33.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEmployeeOfVacacion.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IEmployeeOfVacacion.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Abstracts\\IEmployeeOfVacacion.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IEmployeeOfVacacion.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Abstracts\\IEmployeeOfVacacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T06:19:52.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PositionsService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\PositionsService.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Impelementation\\PositionsService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\PositionsService.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Impelementation\\PositionsService.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAiwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:26:55.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Positions.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Positions.cs",
+              "RelativeDocumentMoniker": "HrProject\\Entities\\Positions.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Positions.cs",
+              "RelativeToolTip": "HrProject\\Entities\\Positions.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:26:02.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PositionCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\PositionDTO\\PositionCreateDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\PositionDTO\\PositionCreateDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\PositionDTO\\PositionCreateDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\PositionDTO\\PositionCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:39:17.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IPositions.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IPositions.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Abstracts\\IPositions.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IPositions.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Abstracts\\IPositions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:38:58.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DivisionService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\DivisionService.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Impelementation\\DivisionService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Impelementation\\DivisionService.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Impelementation\\DivisionService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:36:04.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetAllEmpOfVacDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\EmployeeofVacacionDTO\\GetAllEmpOfVacDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\EmployeeofVacacionDTO\\GetAllEmpOfVacDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\EmployeeofVacacionDTO\\GetAllEmpOfVacDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\EmployeeofVacacionDTO\\GetAllEmpOfVacDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T06:27:11.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateEmpOfVacDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\EmployeeofVacacionDTO\\CreateEmpOfVacDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\EmployeeofVacacionDTO\\CreateEmpOfVacDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\EmployeeofVacacionDTO\\CreateEmpOfVacDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\EmployeeofVacacionDTO\\CreateEmpOfVacDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T06:23:55.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UpdateEmpOfVacDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\EmployeeofVacacionDTO\\UpdateEmpOfVacDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\EmployeeofVacacionDTO\\UpdateEmpOfVacDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\EmployeeofVacacionDTO\\UpdateEmpOfVacDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\EmployeeofVacacionDTO\\UpdateEmpOfVacDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T06:25:02.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IVacacionService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IVacacionService.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Abstracts\\IVacacionService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IVacacionService.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Abstracts\\IVacacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:08:22.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IEmployees.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IEmployees.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Abstracts\\IEmployees.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IEmployees.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Abstracts\\IEmployees.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:38:09.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UpdateVacasionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\VacacionDTOs\\UpdateVacasionDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\VacacionDTOs\\UpdateVacasionDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\VacacionDTOs\\UpdateVacasionDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\VacacionDTOs\\UpdateVacasionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:42:50.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DepartmentGetAllDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\DepartmentDTO\\DepartmentGetAllDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\DepartmentDTO\\DepartmentGetAllDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\DepartmentDTO\\DepartmentGetAllDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\DepartmentDTO\\DepartmentGetAllDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:39:05.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Departments.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Departments.cs",
+              "RelativeDocumentMoniker": "HrProject\\Entities\\Departments.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Departments.cs",
+              "RelativeToolTip": "HrProject\\Entities\\Departments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:22:57.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PositionUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\PositionDTO\\PositionUpdateDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\PositionDTO\\PositionUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\PositionDTO\\PositionUpdateDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\PositionDTO\\PositionUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:27:38.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DivisionUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\DivisionDTOs\\DivisionUpdateDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\DivisionDTOs\\DivisionUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\DivisionDTOs\\DivisionUpdateDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\DivisionDTOs\\DivisionUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:38:36.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EmployeesCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\EmployeesDTOS\\EmployeesCreateDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\EmployeesDTOS\\EmployeesCreateDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\EmployeesDTOS\\EmployeesCreateDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\EmployeesDTOS\\EmployeesCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:26:47.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Abstracts\\IDepartmentService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IDepartmentService.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Abstracts\\IDepartmentService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:49:13.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DepartmentUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\DepartmentDTO\\DepartmentUpdateDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\DepartmentDTO\\DepartmentUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\DepartmentDTO\\DepartmentUpdateDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\DepartmentDTO\\DepartmentUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:39:07.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PositionGetAllDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\PositionDTO\\PositionGetAllDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\PositionDTO\\PositionGetAllDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\PositionDTO\\PositionGetAllDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\PositionDTO\\PositionGetAllDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:27:21.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DublicateException.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Exceptions\\DublicateException.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Exceptions\\DublicateException.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Exceptions\\DublicateException.cs",
+              "RelativeToolTip": "Hr.Business\\Exceptions\\DublicateException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:39:21.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IDivisionService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IDivisionService.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Services\\Abstracts\\IDivisionService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Services\\Abstracts\\IDivisionService.cs",
+              "RelativeToolTip": "Hr.Business\\Services\\Abstracts\\IDivisionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:30:25.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DepartmentCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\DepartmentDTO\\DepartmentCreateDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\DepartmentDTO\\DepartmentCreateDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\DepartmentDTO\\DepartmentCreateDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\DepartmentDTO\\DepartmentCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:01:09.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "HrProject\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "HrProject\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:18:18.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Personel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Personel.cs",
+              "RelativeDocumentMoniker": "HrProject\\Entities\\Personel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Personel.cs",
+              "RelativeToolTip": "HrProject\\Entities\\Personel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:25:21.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Empoyees.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Empoyees.cs",
+              "RelativeDocumentMoniker": "HrProject\\Entities\\Empoyees.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\HrProject\\Entities\\Empoyees.cs",
+              "RelativeToolTip": "HrProject\\Entities\\Empoyees.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvwYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:23:23.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Hr.Business\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T13:59:28.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DepartmentDeleteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\DepartmentDTO\\DepartmentDeleteDTO.cs",
+              "RelativeDocumentMoniker": "Hr.Business\\DTos\\DepartmentDTO\\DepartmentDeleteDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HrProject\\Hr.Business\\DTos\\DepartmentDTO\\DepartmentDeleteDTO.cs",
+              "RelativeToolTip": "Hr.Business\\DTos\\DepartmentDTO\\DepartmentDeleteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:39:03.343Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

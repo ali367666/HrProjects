@@ -1,0 +1,17 @@
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\bin\Debug\net8.0\Hr.DataAccess.deps.json
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\bin\Debug\net8.0\Hr.DataAccess.dll
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\bin\Debug\net8.0\Hr.DataAccess.pdb
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\bin\Debug\net8.0\Hr.Core.dll
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\bin\Debug\net8.0\Hr.Core.pdb
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\Hr.DataAccess.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\Hr.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\Hr.DataAccess.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\Hr.DataAccess.AssemblyInfo.cs
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\Hr.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\Hr.DataA.C79C806C.Up2Date
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\Hr.DataAccess.dll
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\refint\Hr.DataAccess.dll
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\Hr.DataAccess.pdb
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\ref\Hr.DataAccess.dll
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\bin\Debug\net8.0\Hr.DataAccess.runtimeconfig.json
+C:\Users\HP\source\repos\HrProject\Hr.DataAccess\obj\Debug\net8.0\Hr.DataAccess.genruntimeconfig.cache
